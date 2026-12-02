@@ -9,10 +9,12 @@ const translations = {
     nav_contacto: 'Contacto',
 
     // Hero
+    hero_status: '● Disponible para proyectos',
     hero_role_prefix: 'Soy ',
     hero_greeting: 'Hola, mi nombre es',
     hero_desc: 'Desarrollador Full Stack Junior desde 🇩🇴 República Dominicana. Apasionado por construir soluciones reales con código limpio.',
     hero_btn_proyectos: 'Ver proyectos →',
+    hero_btn_cv: 'Descargar CV',
     hero_btn_contacto: 'Contáctame',
 
     // Sobre mí
@@ -84,12 +86,15 @@ const translations = {
     nav_certs: 'Certifications',
     nav_idiomas: 'Languages',
     nav_contacto: 'Contact',
+    
 
     // Hero
+    hero_status: '● Available for projects',
     hero_greeting: 'Hi, my name is',
     hero_role_prefix: "I'm ",
     hero_desc: 'Junior Full Stack Developer from 🇩🇴 Dominican Republic. Passionate about building real solutions with clean code.',
     hero_btn_proyectos: 'View projects →',
+    hero_btn_cv: 'Download CV',
     hero_btn_contacto: 'Contact me',
 
     // Sobre mí
