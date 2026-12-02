@@ -20,9 +20,17 @@
   --radius-sm: 6px;
   --radius-md: 10px;
   --radius-lg: 14px;
-  --shadow-green: 0 0 20px rgba(0,255,148,0.15);
+  --shadow-green: 0 0 20px var(--green-glow);
   --transition: 0.2s ease;
   --container: 1100px;
+
+  --space-1: 4px;
+  --space-2: 8px;
+  --space-3: 16px;
+  --space-4: 24px;
+  --space-5: 32px;
+  --space-6: 48px;
+  --space-7: 96px;
 }
 
 *, *::before, *::after { box-sizing: border-box; margin: 0; padding: 0; }
