@@ -4,15 +4,18 @@ const translations = {
     nav_sobre: 'Sobre mí',
     nav_habilidades: 'Habilidades',
     nav_proyectos: 'Proyectos',
+    nav_experiencia: 'Experiencia',
     nav_certs: 'Certificaciones',
     nav_idiomas: 'Idiomas',
     nav_contacto: 'Contacto',
 
     // Hero
+    hero_status: '● Disponible para proyectos',
     hero_role_prefix: 'Soy ',
     hero_greeting: 'Hola, mi nombre es',
     hero_desc: 'Desarrollador Full Stack Junior desde 🇩🇴 República Dominicana. Apasionado por construir soluciones reales con código limpio.',
     hero_btn_proyectos: 'Ver proyectos →',
+    hero_btn_cv: 'Descargar CV',
     hero_btn_contacto: 'Contáctame',
 
     // Sobre mí
@@ -41,6 +44,18 @@ const translations = {
     skills_cyber2: 'Análisis de vulnerabilidades',
     skills_cyber3: 'Cyber Threat',
 
+    // Experiencia
+    exp_tag: '// experiencia.js',
+    exp_title: 'Experiencia',
+    exp_role: 'Técnico Meteorológico Medio',
+    exp_meta: 'INDOMET · Mar 2024 — Presente',
+    exp_c1_tag: 'Climatología',
+    exp_c1_desc: 'Gestión y verificación de datos de más de 50 estaciones meteorológicas, con base de datos institucional en MS Access.',
+    exp_c2_tag: 'Estación Central',
+    exp_c2_desc: 'Transmisión en tiempo real de datos meteorológicos hacia 3 sistemas internacionales vía software especializado.',
+    exp_c3_tag: 'Meteorología Operativa',
+    exp_c3_desc: 'Elaboración de boletines meteorológicos diarios y mensuales para las plataformas WDQMS.',
+    
     // Proyectos
     proyectos_tag: '// proyectos.js',
     proyectos_title: 'Proyectos',
@@ -51,7 +66,19 @@ const translations = {
 
     // Certificaciones
     certs_tag: '// certificaciones.js',
+    cert_linux: 'Manejo del Sistema Operativo Linux (60h)',
+    cert_avanzado: 'Ciberseguridad Nivel Avanzado (80h)',
+    cert_wigos: 'WIGOS y Normativa Internacional OMM (30h)',
+    cert_technical: 'Redacción de Informes Técnicos (25h)',
+    cert_conflictos: 'Manejo de Conflictos (50h)',
+    cert_diseno: 'Diseño Gráfico para Redes Sociales (90h)',
+    cert_ia: 'IA Aplicada al Trabajo (39h)',
     certs_title: 'Certificaciones',
+    filter_all: 'Todas',
+    filter_dev: 'Desarrollo',
+    filter_cyber: 'Ciberseguridad',
+    filter_cloud: 'Cloud',
+    filter_other: 'Otros',
 
     // Idiomas
     idiomas_tag: '// idiomas.js',
@@ -67,6 +94,7 @@ const translations = {
     contacto_desc: '¿Tienes un proyecto en mente o quieres trabajar juntos? Estoy disponible para proyectos freelance y oportunidades laborales. ¡Hablemos!',
     contacto_nombre: 'Nombre',
     contacto_nombre_ph: 'Tu nombre',
+    contacto_email: 'Correo electrónico',
     contacto_email_ph: 'tu@email.com',
     contacto_mensaje: 'Mensaje',
     contacto_mensaje_ph: 'Cuéntame sobre tu proyecto...',
@@ -81,15 +109,19 @@ const translations = {
     nav_sobre: 'About me',
     nav_habilidades: 'Skills',
     nav_proyectos: 'Projects',
+    nav_experiencia: 'Experience',
     nav_certs: 'Certifications',
     nav_idiomas: 'Languages',
     nav_contacto: 'Contact',
+    
 
     // Hero
+    hero_status: '● Available for projects',
     hero_greeting: 'Hi, my name is',
     hero_role_prefix: "I'm ",
     hero_desc: 'Junior Full Stack Developer from 🇩🇴 Dominican Republic. Passionate about building real solutions with clean code.',
     hero_btn_proyectos: 'View projects →',
+    hero_btn_cv: 'Download CV',
     hero_btn_contacto: 'Contact me',
 
     // Sobre mí
@@ -118,6 +150,19 @@ const translations = {
     skills_cyber1: 'Risk management',
     skills_cyber2: 'Vulnerability analysis',
     skills_cyber3: 'Cyber Threat',
+
+    // Experiencia
+    exp_tag: '// experience.js',
+    exp_title: 'Experience',
+    exp_role: 'Meteorological Technician',
+    exp_meta: 'INDOMET · Mar 2024 — Present',
+    exp_c1_tag: 'Climatology',
+    exp_c1_desc: 'Management and verification of data from more than 50 meteorological stations, with institutional database in MS Access.',
+    exp_c2_tag: 'Central Station',
+    exp_c2_desc: 'Real-time transmission of meteorological data to 3 international systems via specialized software.',
+    exp_c3_tag: 'Operational Meteorology',
+    exp_c3_desc: 'Preparation of daily and monthly meteorological bulletins for the WDQMS platforms.',
+
  
     // Proyectos
     proyectos_tag: '// projects.js',
@@ -129,7 +174,19 @@ const translations = {
 
     // Certificaciones
     certs_tag: '// certifications.js',
+    cert_linux: 'Linux Operating System Management (60h)',
+    cert_avanzado: 'Advanced Cybersecurity (80h)',
+    cert_wigos: 'WIGOS and WMO International Regulations (30h)',
+    cert_technical: 'Technical Report Writing (25h)',
+    cert_conflictos: 'Conflict Management (50h)',
+    cert_diseno: 'Graphic Design for Social Media (90h)',
+    cert_ia: 'AI Applied to the Workplace (39h)',
     certs_title: 'Certifications',
+    filter_all: 'All',
+    filter_dev: 'Development',
+    filter_cyber: 'Cybersecurity',
+    filter_cloud: 'Cloud',
+    filter_other: 'Other',
 
     // Idiomas
     idiomas_tag: '// languages.js',
@@ -145,6 +202,7 @@ const translations = {
     contacto_desc: 'Do you have a project in mind or want to work together? I am available for freelance projects and job opportunities. Let\'s talk!',
     contacto_nombre: 'Name',
     contacto_nombre_ph: 'Your name',
+    contacto_email: 'Email',
     contacto_email_ph: 'your@email.com',
     contacto_mensaje: 'Message',
     contacto_mensaje_ph: 'Tell me about your project...',
@@ -193,5 +251,3 @@ function applyTranslations(lang) {
 document.getElementById('langToggle').addEventListener('click', () => {
   applyTranslations(currentLang === 'es' ? 'en' : 'es');
 });
-
-typeof applyTranslations

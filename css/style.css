@@ -10,7 +10,7 @@
   --navy-card:    #1A2235;
   --white:        #FFFFFF;
   --text:         #E2E8F0;
-  --text-muted:   #64748B;
+  --text-muted:   #94a3b8;
   --border:       #1E293B;
 
   --font-display: 'Barlow Condensed', sans-serif;
@@ -20,9 +20,17 @@
   --radius-sm: 6px;
   --radius-md: 10px;
   --radius-lg: 14px;
-  --shadow-green: 0 0 20px rgba(0,255,148,0.15);
+  --shadow-green: 0 0 20px var(--green-glow);
   --transition: 0.2s ease;
   --container: 1100px;
+
+  --space-1: 4px;
+  --space-2: 8px;
+  --space-3: 16px;
+  --space-4: 24px;
+  --space-5: 32px;
+  --space-6: 48px;
+  --space-7: 96px;
 }
 
 *, *::before, *::after { box-sizing: border-box; margin: 0; padding: 0; }
@@ -1258,3 +1266,22 @@ a, button, input, textarea, select, label,
   background: var(--green);
   color: var(--navy);
 }
+
+.hero__status {
+  display: inline-block;
+  margin-bottom: var(--space-3);
+  padding: var(--space-1) var(--space-3);
+  font-family: var(--font-code);
+  font-size: 12px;
+  color: var(--green);
+  background: var(--green-glow);
+  border: 1px solid var(--green-dark);
+  border-radius: 999px;
+}
+
+.cert-card[hidden] { display: none; }
+ 
+.certs-filters { display: flex; flex-wrap: wrap; gap: var(--space-2); margin-bottom: var(--space-5); }
+.filter-btn { font-family: var(--font-code); font-size: 13px; color: var(--text-muted); background: transparent; border: 1px solid var(--border); border-radius: 999px; padding: 8px 18px; min-height: 44px; cursor: pointer; transition: var(--transition); }
+.filter-btn:hover { color: var(--green); border-color: var(--green); }
+.filter-btn.is-active { background: var(--green); color: var(--navy); border-color: var(--green); font-weight: 600; }
