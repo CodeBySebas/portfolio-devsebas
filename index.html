@@ -42,13 +42,13 @@
     <nav class="nav-links" id="navLinks">
      <a href="#sobre-mi" data-i18n="nav_sobre">Sobre mí</a>
      <a href="#habilidades" data-i18n="nav_habilidades">Habilidades</a>
-     <a href="#proyectos" data-i18n="nav_proyectos">Proyectos</a>
      <a href="#experiencia" data-i18n="nav_experiencia">Experiencia</a>
+     <a href="#proyectos" data-i18n="nav_proyectos">Proyectos</a>
      <a href="#certificaciones" data-i18n="nav_certs">Certificaciones</a>
      <a href="#idiomas" data-i18n="nav_idiomas">Idiomas</a>
      <a href="#contacto" data-i18n="nav_contacto">Contacto</a>
     </nav>
-      </nav>
+    
       <button class="lang-toggle" id="langToggle">ES / EN</button>
       <button class="hamburger" id="hamburger" aria-label="Abrir menú">
       <i class="ti ti-menu-2"></i>
@@ -95,13 +95,12 @@
           Ver proyectos →
           </a>
           <a href="docs/CV-Sebastian-Rodriguez.pdf" class="btn btn--outline btn--lg" download data-i18n="hero_btn_cv"> Descargar CV </a>
-          </a>
         </div>
         <div class="hero__social">
           <a href="https://github.com/CodeBySebas" target="_blank" aria-label="GitHub">
             <i class="ti ti-brand-github"></i>
           </a>
-          <a href="https://www.linkedin.com/in/sebastian-rodríguez-mariano-16883b383" 
+          <a href="https://www.linkedin.com/in/sebastian-rodriguez-mariano-16883b383" 
           target="_blank" aria-label="LinkedIn">
             <i class="ti ti-brand-linkedin"></i>
           </a>
@@ -154,11 +153,11 @@
               <span class="about__stat-label" data-i18n="sobre_stat1">Años programando</span>
             </div>
             <div class="about__stat">
-              <span class="about__stat-num">10+</span>
+              <span class="about__stat-num">13+</span>
               <span class="about__stat-label" data-i18n="sobre_stat2">Certificaciones</span>
             </div>
             <div class="about__stat">
-              <span class="about__stat-num">10+</span>
+              <span class="about__stat-num">4</span>
               <span class="about__stat-label" data-i18n="sobre_stat3">Proyectos</span>
             </div>
           </div>
@@ -282,7 +281,7 @@
               <span>Git</span>
             </div>
             <div class="skill-card">
-              <i class="fi-github"></i>
+              <i class="fa-brands fa-github"></i>
               <span>GitHub</span>
             </div>
             <div class="skill-card">
@@ -312,7 +311,39 @@
             </div>
           </div>
         </div>
-      </section>
+
+      </div>
+    </div>
+  </section>
+
+  <!-- ===== EXPERIENCIA ===== -->
+   <section class="section" id="experiencia">   
+    <div class="container">
+      <span class ="section__tag" data-i18n="exp_tag">// experiencia.js</span>
+      <h2 class="section__title" data-i18n="exp_title">Experiencia</h2>
+
+      <div class="timeline">
+        <div class="timeline__item">
+          <h3 class="timeline__role" data-i18n="exp_role">Técnico Meteorólogo Medio</h3>
+          <span class="timeline__meta" data-i18n="exp_meta">INDOMET · Mar 2024 — Presente</span>
+          <div class="timeline__cards">
+            <div class="timeline__card">
+           <div class="timeline__card-tag" data-i18n="exp_c1_tag">Climatología</div>
+           <p data-i18n="exp_c1_desc"> Gestión y verificación de datos de más de 50 estaciones meteorológicas, con base de datos institucional en MS Access.</p>
+          </div>
+           <div class="timeline__card">
+            <div class="timeline__card-tag" data-i18n="exp_c2_tag">Estación Central </div>
+            <p data-i18n="exp_c2_desc">Transmisión en tiempo real de datos meteorológicos hacia 3 sistemas internacionales vía software especializado.</p>
+           </div>
+           <div class="timeline__card">
+            <div class="timeline__card-tag" data-i18n="exp_c3_tag">Meteorología Operativa</div>
+            <p data-i18n="exp_c3_desc">Elaboración de boletines meteorológicos diarios y mensuales para las plataformas WDQMS.</p>
+            </div>   
+          </div>     
+       </div>       
+     </div>         
+   </div>         
+  </section>
 
   <!-- ===== PROYECTOS ===== -->
   <section class="section" id="proyectos">
@@ -331,11 +362,11 @@
             </div>
             <div class="project-card__links">
               <a href="https://github.com/CodeBySebas/Mudanzas-Soriano" 
-              target="_blank" aria-label="GitHub">
+              target="_blank" rel="noopener" aria-label="GitHub">
                 <i class="ti ti-brand-github"></i>
               </a>
-              <a href="https://codebysebas.github.io/Mudanzas-Soriano/" 
-              target="_blank" aria-label="Live demo">
+              <a href="https://mudanzas-soriano.vercel.app/" 
+              target="_blank" rel="noopener" aria-label="Live demo">
                 <i class="ti ti-external-link"></i>
               </a>
             </div>
@@ -361,7 +392,7 @@
       <i class="ti ti-folder-filled"></i>
     </div>
     <div class="project-card__links">
-      <a href="https://github.com/CodeBySebas/-gestor-contactos.git" 
+      <a href="https://github.com/CodeBySebas/-gestor-contactos" 
          target="_blank" aria-label="GitHub">
         <i class="ti ti-brand-github"></i>
       </a>
@@ -415,19 +446,27 @@
       <span class="section__tag" data-i18n="certs_tag">// certificaciones.js</span>
       <h2 class="section__title" data-i18n="certs_title">Certificaciones</h2>
 
+      <div class="certs-filters">
+        <button class="filter-btn is-active" data-filter="all" data-i18n="filter_all">Todas</button>
+        <button class="filter-btn" data-filter="desarrollo" data-i18n="filter_dev">Desarrollo</button>
+        <button class="filter-btn" data-filter="ciberseguridad" data-i18n="filter_cyber">Ciberseguridad</button>
+        <button class="filter-btn" data-filter="cloud" data-i18n="filter_cloud">Cloud</button>
+        <button class="filter-btn" data-filter="otros" data-i18n="filter_other">Otros</button>
+      </div>
+
       <div class="certs-grid">
-        <div class="cert-card">
+        <div class="cert-card" data-category="ciberseguridad">
   <div class="cert-card__icon">
     <i class="ti ti-shield-check"></i>
   </div>
   <div class="cert-card__info">
-    <h3>Ciberseguridad Nivel Avanzado (80h)</h3>
+    <h3 data-i18n="cert_avanzado">Ciberseguridad Nivel Avanzado (80h)</h3>
     <span class="cert-card__issuer">INDOTEL / BID / Cymetria Group</span>
     <span class="cert-card__year">2026</span>
   </div>
 </div>
 
-<div class="cert-card">
+<div class="cert-card" data-category="cloud">
   <div class="cert-card__icon">
     <i class="ti ti-cloud-computing"></i>
   </div>
@@ -438,7 +477,7 @@
   </div>
 </div>
 
-<div class="cert-card">
+<div class="cert-card" data-category="ciberseguridad">
   <div class="cert-card__icon">
     <i class="ti ti-certificate"></i>
   </div>
@@ -449,7 +488,7 @@
   </div>
 </div>
 
-<div class="cert-card">
+<div class="cert-card" data-category="desarrollo">
   <div class="cert-card__icon">
     <i class="ti ti-code"></i>
   </div>
@@ -460,18 +499,18 @@
   </div>
 </div>
 
-        <div class="cert-card">
+        <div class="cert-card" data-category="desarrollo">
           <div class="cert-card__icon">
             <i class="ti ti-database"></i>
           </div>
           <div class="cert-card__info">
-            <h3 data-i18n="cert1_title">Databases and SQL for Data Science with Python</h3>
+            <h3>Databases and SQL for Data Science with Python</h3>
             <span class="cert-card__issuer">IBM / Coursera</span>
             <span class="cert-card__year">2026</span>
           </div>
         </div>
 
-        <div class="cert-card">
+        <div class="cert-card" data-category="desarrollo">
           <div class="cert-card__icon">
             <i class="ti ti-brand-git"></i>
           </div>
@@ -482,18 +521,8 @@
           </div>
         </div>
 
-        <div class="cert-card">
-          <div class="cert-card__icon">
-            <i class="ti ti-shield"></i>
-          </div>
-          <div class="cert-card__info">
-            <h3>Ciberseguridad Nivel Intermedio (80h)</h3>
-            <span class="cert-card__issuer">INDOTEL / BID / Cymetria Group</span>
-            <span class="cert-card__year">2026</span>
-          </div>
-        </div>
 
-        <div class="cert-card">
+        <div class="cert-card" data-category="ciberseguridad">
           <div class="cert-card__icon">
             <i class="ti ti-shield-lock"></i>
           </div>
@@ -504,40 +533,73 @@
           </div>
         </div>
 
-        <div class="cert-card">
+        <div class="cert-card" data-category="otros">
           <div class="cert-card__icon">
             <i class="ti ti-cloud"></i>
           </div>
           <div class="cert-card__info">
-            <h3>WIGOS y Normativa Internacional OMM (30h)</h3>
+            <h3 data-i18n="cert_wigos">WIGOS y Normativa Internacional OMM (30h)</h3>
             <span class="cert-card__issuer">OMM / ENANDES+</span>
             <span class="cert-card__year">2024</span>
           </div>
         </div>
 
-        <div class="cert-card">
+        <div class="cert-card" data-category="otros">
           <div class="cert-card__icon">
             <i class="ti ti-file-text"></i>
           </div>
           <div class="cert-card__info">
-            <h3>Redacción de Informes Técnicos (25h)</h3>
+            <h3 data-i18n="cert_technical">Redacción de Informes Técnicos (25h)</h3>
             <span class="cert-card__issuer">INFOTEP / INDOMET</span>
             <span class="cert-card__year">2025</span>
           </div>
         </div>
 
-        <div class="cert-card">
+        
+        <div class="cert-card" data-category="otros">
   <div class="cert-card__icon">
     <i class="fa-brands fa-linux"></i>
   </div>
   <div class="cert-card__info">
-    <h3>Linux Basico (60h)</h3>
+    <h3 data-i18n="cert_linux">Manejo del Sistema Operativo Linux (60h)</h3>
     <span class="cert-card__issuer">INFOTEP / INDOMET</span>
     <span class="cert-card__year">2026</span>
   </div>
 </div>
-          </div>
-        </div>
+
+
+<div class="cert-card" data-category="otros">
+  <div class="cert-card__icon">
+    <i class="ti ti-users-group"></i>
+  </div>
+  <div class="cert-card__info">
+    <h3 data-i18n="cert_conflictos">Manejo de Conflictos (50h)</h3>
+    <span class="cert-card__issuer">INFOTEP / INDOMET</span>
+    <span class="cert-card__year">2025</span>
+  </div>
+</div>
+
+<div class="cert-card" data-category="otros">
+  <div class="cert-card__icon">
+    <i class="ti ti-palette"></i>
+  </div>
+  <div class="cert-card__info">
+    <h3 data-i18n="cert_diseno">Diseño Gráfico para Redes Sociales (90h)</h3>
+    <span class="cert-card__issuer">INFOTEP / INDOMET</span>
+    <span class="cert-card__year">2024</span>
+  </div>
+</div>
+
+<div class="cert-card" data-category="otros">
+  <div class="cert-card__icon">
+    <i class="ti ti-robot"></i>
+  </div>
+  <div class="cert-card__info">
+    <h3 data-i18n="cert_ia">IA Aplicada al Trabajo (39h)</h3>
+    <span class="cert-card__issuer">INFOTEP / INDOMET</span>
+    <span class="cert-card__year">2026</span>
+  </div>
+</div>
 
       </div>
     </div>
@@ -598,7 +660,7 @@
               <i class="ti ti-mail"></i>
               sr.mariano13@gmail.com
             </a>
-            <a href="https://www.linkedin.com/in/sebastian-rodríguez-mariano-16883b383" 
+            <a href="https://www.linkedin.com/in/sebastian-rodriguez-mariano-16883b383" 
             target="_blank" class="contact__link">
               <i class="ti ti-brand-linkedin"></i>
               linkedin.com/in/sebastian-rodriguez
@@ -617,6 +679,7 @@
             <label for="nombre" data-i18n="contacto_nombre">Nombre</label>
             <input type="text" id="nombre" name="nombre" 
             data-i18n-ph="contacto_nombre_ph" placeholder="Tu nombre" required /> 
+          </div>
           <div class="form-group">
             <label for="email" data-i18n="contacto_email">Email</label>
             <input type="email" id="email" name="email" 
@@ -651,7 +714,7 @@
         <a href="https://github.com/CodeBySebas" target="_blank">
           <i class="ti ti-brand-github"></i>
         </a>
-        <a href="https://www.linkedin.com/in/sebastian-rodríguez-mariano-16883b383" 
+        <a href="https://www.linkedin.com/in/sebastian-rodriguez-mariano-16883b383" 
         target="_blank">
           <i class="ti ti-brand-linkedin"></i>
         </a>
@@ -661,7 +724,6 @@
       </div>
     </div>
   </footer>
-</footer>
 
   <script src="js/i18n.js"></script>
   <script src="js/main.js"></script>
