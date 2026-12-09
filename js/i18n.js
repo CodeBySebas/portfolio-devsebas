@@ -43,6 +43,7 @@ const translations = {
     skills_cyber1: 'Gestión de riesgos',
     skills_cyber2: 'Análisis de vulnerabilidades',
     skills_cyber3: 'Cyber Threat',
+    skills_other: 'También trabajé con',
 
     // Experiencia
     exp_tag: '// experiencia.js',
@@ -60,9 +61,14 @@ const translations = {
     proyectos_tag: '// proyectos.js',
     proyectos_title: 'Proyectos',
     proyecto1_desc: 'Landing page profesional para empresa de mudanzas en Chile. Diseño mobile-first con animaciones, contador animado, galería de fotos y formulario integrado con WhatsApp.',
+    proy_featured: 'Empresa de Mudanzas',
+    proy_demo: 'Demo en Vercel →',
+    proy_repo: 'Repositorio',
+    proyecto_impulsa_desc: 'Landing page para ImpulsaDev, una agencia de desarrollo web personal. Diseño mobile-first con animaciones, galería de fotos y formulario integrado con WhatsApp.',
+    proy_featured2:'Agencia Web Profesional', 
+    proy_demo2: 'Demo en Vercel →',
+    proy_repo2: 'Repositorio',
     proyecto2_desc: 'Sistema automatizado para limpiar, unificar y procesar contactos desde múltiples fuentes Excel. Incluye deduplicación, filtro de spam y generación de gráficas automáticas.',
-    proyecto3_title: 'Próximo proyecto',
-    proyecto3_desc: 'Más proyectos en camino. El aprendizaje no para 🚀',
 
     // Certificaciones
     certs_tag: '// certificaciones.js',
@@ -150,6 +156,7 @@ const translations = {
     skills_cyber1: 'Risk management',
     skills_cyber2: 'Vulnerability analysis',
     skills_cyber3: 'Cyber Threat',
+    skills_other: 'Also worked with',
 
     // Experiencia
     exp_tag: '// experience.js',
@@ -168,9 +175,15 @@ const translations = {
     proyectos_tag: '// projects.js',
     proyectos_title: 'Projects',
     proyecto1_desc: 'Professional landing page for a moving company in Chile. Mobile-first design with animations, animated counter, photo gallery and WhatsApp integrated form.',
-    proyecto2_desc: 'Automated system to clean, unify and process contacts from multiple Excel sources. Includes deduplication, spam filtering and automatic chart generation.',
-    proyecto3_title: 'Next project',
-    proyecto3_desc: 'More projects on the way. The learning never stops 🚀',
+    proy_featured: 'Moving Company',
+    proy_demo: 'Demo on Vercel →',
+    proy_repo: 'Repository',
+    proyecto_impulsa_desc: 'Landing page for ImpulsaDev, a personal web development agency. Mobile-first design with animations, photo gallery, and form integrated with WhatsApp.',
+    proy_impulsa: 'ImpulsaDev',
+    proy_featured2: 'Boutique Web Agency',
+    proy_demo2: 'Demo on Vercel →',
+    proy_repo2: 'Repository',
+    proyecto2_desc: 'Automated system to clean, unify, and process contacts from multiple Excel sources. Includes deduplication, spam filtering, and automatic chart generation.',
 
     // Certificaciones
     certs_tag: '// certifications.js',

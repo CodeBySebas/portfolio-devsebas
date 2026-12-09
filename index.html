@@ -210,63 +210,37 @@
         <!-- Frontend -->
         <div class="skills-group">
           <h3 class="skills-group__title" data-i18n="skills_frontend">
-          <i class="ti ti-browser"></i> Frontend
-         </h3>
+            <i class="ti ti-browser"></i> Frontend
+          </h3>
           <div class="skills-grid">
-            <div class="skill-card">
-              <i class="ti ti-brand-html5"></i>
-              <span>HTML5</span>
-            </div>
-            <div class="skill-card">
-              <i class="ti ti-brand-css3"></i>
-              <span>CSS3</span>
-            </div>
-            <div class="skill-card">
-              <i class="ti ti-brand-javascript"></i>
-              <span>JavaScript</span>
-            </div>
+            <span class="skill-chip"><i class="ti ti-brand-html5"></i>HTML5</span>
+            <span class="skill-chip"><i class="ti ti-brand-css3"></i>CSS3</span>
+            <span class="skill-chip"><i class="ti ti-brand-javascript"></i>JavaScript</span>
           </div>
         </div>
 
         <!-- Backend -->
         <div class="skills-group">
           <h3 class="skills-group__title" data-i18n="skills_backend">
-          <i class="ti ti-server"></i> Backend
+            <i class="ti ti-server"></i> Backend
           </h3>
           <div class="skills-grid">
-            <div class="skill-card">
-              <i class="ti ti-brand-python"></i>
-              <span>Python</span>
-            </div>
-            <div class="skill-card">
-              <i class="ti ti-brand-flask"></i>
-              <span>Flask</span>
-            </div>
-            <div class="skill-card">
-              <i class="ti ti-diamond"></i>
-              <span>C#</span>
-            </div>
+            <span class="skill-chip"><i class="ti ti-brand-python"></i>Python</span>
+            <span class="skill-chip"><i class="ti ti-flask"></i>Flask</span>
+            <span class="skill-chip"><i class="ti ti-server-2"></i>Django</span>
           </div>
         </div>
 
         <!-- Bases de datos -->
         <div class="skills-group">
           <h3 class="skills-group__title" data-i18n="skills_db">
-          <i class="ti ti-database"></i> Bases de datos
+            <i class="ti ti-database"></i> Bases de datos
           </h3>
           <div class="skills-grid">
-            <div class="skill-card">
-              <i class="ti ti-database"></i>
-              <span>SQL Server</span>
-            </div>
-            <div class="skill-card">
-              <i class="ti ti-database"></i>
-              <span>MySQL</span>
-            </div>
-            <div class="skill-card">
-              <i class="ti ti-table"></i>
-              <span>SQL</span>
-            </div>
+            <span class="skill-chip"><i class="ti ti-database"></i>SQL Server</span>
+            <span class="skill-chip"><i class="ti ti-database"></i>MySQL</span>
+            <span class="skill-chip"><i class="ti ti-table"></i>SQL</span>
+            <span class="skill-chip"><i class="ti ti-table"></i>MS Access</span>
           </div>
         </div>
 
@@ -276,18 +250,11 @@
             <i class="ti ti-tools"></i> Herramientas
           </h3>
           <div class="skills-grid">
-            <div class="skill-card">
-              <i class="ti ti-brand-git"></i>
-              <span>Git</span>
-            </div>
-            <div class="skill-card">
-              <i class="fa-brands fa-github"></i>
-              <span>GitHub</span>
-            </div>
-            <div class="skill-card">
-              <i class="ti ti-terminal"></i>
-              <span>Linux/Bash</span>
-            </div>
+            <span class="skill-chip"><i class="ti ti-brand-git"></i>Git</span>
+            <span class="skill-chip"><i class="fa-brands fa-github"></i>GitHub</span>
+            <span class="skill-chip"><i class="ti ti-terminal"></i>Linux/Bash</span>
+            <span class="skill-chip"><i class="ti ti-brand-vercel"></i>Vercel</span>
+            <span class="skill-chip"><i class="ti ti-brand-notion"></i>Notion</span>
           </div>
         </div>
 
@@ -297,18 +264,19 @@
             <i class="ti ti-shield"></i> Ciberseguridad
           </h3>
           <div class="skills-grid">
-            <div class="skill-card">
-              <i class="ti ti-shield-check"></i>
-              <span data-i18n="skills_cyber1">Gestión de riesgos</span>
-            </div>
-            <div class="skill-card">
-              <i class="ti ti-bug"></i>
-              <span data-i18n="skills_cyber2">Análisis de vulnerabilidades</span>
-              </div>
-            <div class="skill-card">
-              <i class="ti ti-shield-lock"></i>
-              <span data-i18n="skills_cyber3">Cyber Threat</span>
-            </div>
+            <span class="skill-chip"><i class="ti ti-shield-check"></i><span data-i18n="skills_cyber1">Gestión de riesgos</span></span>
+            <span class="skill-chip"><i class="ti ti-bug"></i><span data-i18n="skills_cyber2">Análisis de vulnerabilidades</span></span>
+            <span class="skill-chip"><i class="ti ti-shield-lock"></i><span data-i18n="skills_cyber3">Cyber Threat</span></span>
+          </div>
+        </div>
+
+        <!-- También he trabajado con -->
+        <div class="skills-group">
+          <h3 class="skills-group__title" data-i18n="skills_other">
+            <i class="ti ti-history"></i> También he trabajado con
+          </h3>
+          <div class="skills-grid">
+            <span class="skill-chip"><i class="ti ti-diamond"></i>C#</span>
           </div>
         </div>
 
@@ -354,91 +322,83 @@
 
       <div class="projects-grid">
 
-        <!-- Proyecto 1 — Mudanzas Soriano -->
+        <!-- Destacado 1 — Mudanzas Soriano -->
         <div class="project-card project-card--featured">
-          <div class="project-card__header">
-            <div class="project-card__icons">
-              <i class="ti ti-folder-filled"></i>
-            </div>
-            <div class="project-card__links">
-              <a href="https://github.com/CodeBySebas/Mudanzas-Soriano" 
-              target="_blank" rel="noopener" aria-label="GitHub">
-                <i class="ti ti-brand-github"></i>
-              </a>
-              <a href="https://mudanzas-soriano.vercel.app/" 
-              target="_blank" rel="noopener" aria-label="Live demo">
-                <i class="ti ti-external-link"></i>
-              </a>
-            </div>
+          <div class="project-card__media">
+            <img src="img/mudanzas-soriano.webp" alt="Captura de la página principal de Mudanzas Soriano" width="1600" height="1000" loading="lazy">
           </div>
-          <h3 class="project-card__title">Mudanzas Soriano</h3>
-          <p class="project-card__desc" data-i18n="proyecto1_desc">
-           Landing page profesional para empresa de mudanzas en Chile. 
-           Diseño mobile-first con animaciones, contador animado, 
-           galería de fotos y formulario integrado con WhatsApp.
-          </p>
-          <div class="project-card__tags">
-            <span>HTML</span>
-            <span>CSS</span>
-            <span>JavaScript</span>
-            <span>Git</span>
+          <div class="project-card__body">
+            <span class="project-card__tag" data-i18n="proy_featured">Empresa de Mudanzas</span>
+            <h3 class="project-card__title">Mudanzas Soriano</h3>
+            <p class="project-card__desc" data-i18n="proyecto1_desc">
+              Landing page profesional para empresa de mudanzas en Chile. Diseño mobile-first con animaciones, contador animado, galería de fotos y formulario integrado con WhatsApp.
+            </p>
+            <div class="project-card__tags">
+              <span>HTML</span>
+              <span>CSS</span>
+              <span>JavaScript</span>
+              <span>Git</span>
+            </div>
+            <div class="project-card__actions">
+              <a href="https://mudanzas-soriano.vercel.app/" class="btn btn--primary" target="_blank" rel="noopener" data-i18n="proy_demo">Demo en Vercel →</a>
+              <a href="https://github.com/CodeBySebas/Mudanzas-Soriano" class="btn btn--outline" target="_blank" rel="noopener" data-i18n="proy_repo">Repositorio</a>
+            </div>
           </div>
         </div>
 
-        <!-- Proyecto 2 — Gestor de Contactos -->
-<div class="project-card">
-  <div class="project-card__header">
-    <div class="project-card__icons">
-      <i class="ti ti-folder-filled"></i>
-    </div>
-    <div class="project-card__links">
-      <a href="https://github.com/CodeBySebas/-gestor-contactos" 
-         target="_blank" aria-label="GitHub">
-        <i class="ti ti-brand-github"></i>
-      </a>
-    </div>
-  </div>
-  <h3 class="project-card__title">Gestor de Contactos</h3>
-  <p class="project-card__desc" data-i18n="proyecto2_desc">
-  Sistema automatizado para limpiar, unificar y procesar 
-  contactos desde múltiples fuentes Excel. Incluye 
-  deduplicación, filtro de spam y generación de gráficas 
-  automáticas.
-  </p>
-  <div class="project-card__tags">
-    <span>Python</span>
-    <span>Pandas</span>
-    <span>Excel</span>
-    <span>Logging</span>
-  </div>
-</div>
+        <!-- Destacado 2 — Impulsa Dev -->
+        <div class="project-card project-card--featured project-card--reverse">
+          <div class="project-card__media">
+            <img src="img/impulsa-dev.webp" alt="Captura de la página principal de Impulsa Dev" width="1600" height="1000" loading="lazy">
+          </div>
+          <div class="project-card__body">
+            <span class="project-card__tag" data-i18n="proy_featured2">Agencia de Desarrollo Web</span>
+            <h3 class="project-card__title">ImpulsaDev</h3>
+            <p class="project-card__desc" data-i18n="proyecto_impulsa_desc">
+              Sitio de mi agencia de desarrollo web: servicios de páginas, sistemas a medida y automatizaciones, con prueba gratuita de 30 días. Diseño mobile-first con animaciones CSS suaves.
+            </p>
+            <div class="project-card__tags">
+              <span>HTML</span>
+              <span>CSS</span>
+              <span>JavaScript</span>
+              <span>Vercel</span>
+            </div>
+            <div class="project-card__actions">
+              <a href="https://impulsa-dev.vercel.app/" class="btn btn--primary" target="_blank" rel="noopener" data-i18n="proy_demo">Demo en Vercel →</a>
+              <a href="https://github.com/CodeBySebas/ImpulsaDev" class="btn btn--outline" target="_blank" rel="noopener" data-i18n="proy_repo">Repositorio</a>
+            </div>
+          </div>
+        </div>
 
-        <!-- Proyecto 3 — Placeholder -->
+        <!-- Compacto — Gestor de Contactos -->
         <div class="project-card">
           <div class="project-card__header">
             <div class="project-card__icons">
               <i class="ti ti-folder-filled"></i>
             </div>
             <div class="project-card__links">
-              <a href="https://github.com/CodeBySebas" 
-              target="_blank" aria-label="GitHub">
+              <a href="https://github.com/CodeBySebas/-gestor-contactos"
+                 target="_blank" rel="noopener" aria-label="GitHub">
                 <i class="ti ti-brand-github"></i>
               </a>
             </div>
           </div>
-          <h3 class="project-card__title" data-i18n="proyecto3_title">Próximo proyecto</h3>
-          <p class="project-card__desc" data-i18n="proyecto3_desc">
-           Más proyectos en camino. El aprendizaje no para 🚀
-           </p>
+          <h3 class="project-card__title">Gestor de Contactos</h3>
+          <p class="project-card__desc" data-i18n="proyecto2_desc">
+            Sistema automatizado para limpiar, unificar y procesar contactos desde múltiples fuentes Excel. Incluye deduplicación, filtro de spam y generación de gráficas automáticas.
+          </p>
           <div class="project-card__tags">
-            <span>C#</span>
-            <span>SQL Server</span>
+            <span>Python</span>
+            <span>Pandas</span>
+            <span>Excel</span>
+            <span>Logging</span>
           </div>
         </div>
 
       </div>
     </div>
   </section>
+
   <!-- ===== CERTIFICACIONES ===== -->
   <section class="section" id="certificaciones">
     <div class="container">
