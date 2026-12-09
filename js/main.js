@@ -90,28 +90,27 @@ setInterval(type, 80);
 /* ================================
    SCROLL REVEAL
    ================================ */
-const revealEls = document.querySelectorAll(
-  '.skill-card, .project-card, .cert-card'
-);
+// ===== SCROLL REVEAL =====
+(function () {
+  const items = document.querySelectorAll(
+    '.project-card, .cert-card, .skills-group, .timeline__card'
+  );
 
-const observer = new IntersectionObserver((entries) => {
-  entries.forEach((entry, i) => {
-    if (entry.isIntersecting) {
-      setTimeout(() => {
-        entry.target.style.opacity   = '1';
-        entry.target.style.transform = 'translateY(0)';
-      }, i * 100);
-      observer.unobserve(entry.target);
-    }
-  });
-}, { threshold: 0.1 });
+  if (!('IntersectionObserver' in window)) return;
 
-revealEls.forEach(el => {
-  el.style.opacity   = '0';
-  el.style.transform = 'translateY(24px)';
-  el.style.transition = 'opacity 0.5s ease, transform 0.5s ease';
-  observer.observe(el);
-});
+  items.forEach(el => el.classList.add('reveal'));
+
+  const observer = new IntersectionObserver((entries) => {
+    entries.forEach(entry => {
+      if (entry.isIntersecting) {
+        entry.target.classList.add('is-visible');
+        observer.unobserve(entry.target);
+      }
+    });
+  }, { threshold: 0.15 });
+
+  items.forEach(el => observer.observe(el));
+})();
 /* ================================
    SCROLL PROGRESS BAR
    ================================ */
