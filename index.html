@@ -78,7 +78,7 @@
 
       <!-- Contenido izquierda -->
       <div class="hero__content">
-        <span class="hero__status" data-i18n="hero_status">Disponible para proyectos</span>
+        <span class="hero__status" data-i18n="hero_status">● Disponible para proyectos</span>
         <p class="hero__greeting" data-i18n="hero_greeting">Hola, mi nombre es</p>
         <h1 class="hero__name">Sebastian Rodriguez</h1>
         <h2 class="hero__role">
@@ -634,26 +634,38 @@
         </div>
 
         <!-- Formulario derecha -->
-        <form class="contact-form" id="contactForm">
-          <div class="form-group">
-            <label for="nombre" data-i18n="contacto_nombre">Nombre</label>
-            <input type="text" id="nombre" name="nombre" 
-            data-i18n-ph="contacto_nombre_ph" placeholder="Tu nombre" required /> 
-          </div>
-          <div class="form-group">
-            <label for="email" data-i18n="contacto_email">Email</label>
-            <input type="email" id="email" name="email" 
-           data-i18n-ph="contacto_email_ph" placeholder="tu@email.com" required />
-          </div>
-          <div class="form-group">
-            <label for="mensaje" data-i18n="contacto_mensaje">Mensaje</label>
-            <textarea id="mensaje" name="mensaje" rows="4" 
-            data-i18n-ph="contacto_mensaje_ph" placeholder="Cuéntame sobre tu proyecto..."></textarea>
-          </div>
-          <button type="submit" class="btn btn--primary btn--full" data-i18n="contacto_btn">
-           Enviar mensaje →
-          </button>
-        </form>
+<form class="contact-form" id="contactForm">
+
+  <input type="hidden" name="access_key" value="YOUR_ACCESS_KEY_HERE">
+  <input type="hidden" name="subject" value="Nuevo mensaje desde tu portafolio DevSebas">
+  <div class="form-honeypot" aria-hidden="true">
+    <input type="text" name="botcheck" tabindex="-1" autocomplete="off">
+  </div>
+
+  <div class="form-group">
+    <label for="nombre" data-i18n="contacto_nombre">Nombre</label>
+    <input type="text" id="nombre" name="nombre" autocomplete="name"
+      data-i18n-ph="contacto_nombre_ph" placeholder="Tu nombre" required />
+  </div>
+
+  <div class="form-group">
+    <label for="email" data-i18n="contacto_email">Email</label>
+    <input type="email" id="email" name="email" autocomplete="email"
+      data-i18n-ph="contacto_email_ph" placeholder="tu@email.com" required />
+  </div>
+
+  <div class="form-group">
+    <label for="mensaje" data-i18n="contacto_mensaje">Mensaje</label>
+    <textarea id="mensaje" name="mensaje" rows="4" required minlength="10"
+      data-i18n-ph="contacto_mensaje_ph" placeholder="Cuéntame sobre tu proyecto..."></textarea>
+  </div>
+
+  <button type="submit" class="btn btn--primary btn--full" data-i18n="contacto_btn">
+    Enviar mensaje →
+  </button>
+  <p class="form-status" id="formStatus" role="status" aria-live="polite"></p>
+
+</form>
 
       </div>
     </div>

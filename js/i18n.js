@@ -105,6 +105,10 @@ const translations = {
     contacto_mensaje: 'Mensaje',
     contacto_mensaje_ph: 'Cuéntame sobre tu proyecto...',
     contacto_btn: 'Enviar mensaje →',
+    Form_sending: 'Enviando...',
+    form_ok:'¡Mensaje enviado! Te responderé pronto.',
+    form_error:'No se pudo enviar. Por favor, inténtalo de nuevo.',
+    form_network:'Sin conexión. Por favor, revisa tu internet e inténtalo de nuevo.',
 
     // Footer
     footer_copy: '© 2026 Sebastian Rodriguez · Desarrollado en RD DevSebas · Todos los derechos reservados',
@@ -220,6 +224,10 @@ const translations = {
     contacto_mensaje: 'Message',
     contacto_mensaje_ph: 'Tell me about your project...',
     contacto_btn: 'Send message →',
+    form_sending: 'Sending...',
+    form_ok:'Message sent! I\'ll reply soon.',
+    form_error:'Could not send. Please try again.',
+    form_network:'No connection. Please check your internet and try again.',
 
     // Footer
     footer_copy: '© 2026 Sebastian Rodriguez · Developed in DR DevSebas · All rights reserved',
