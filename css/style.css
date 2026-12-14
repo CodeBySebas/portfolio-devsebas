@@ -1331,3 +1331,5 @@ a, button, input, textarea, select, label,
   color: var(--green);
   margin-bottom: var(--space-3);
 }
+
+.btn--full { width: 100%; justify-content: center; }
