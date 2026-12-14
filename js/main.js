@@ -148,22 +148,6 @@ hoverEls.forEach(el => {
     cursorFollower.classList.remove('cursor-follower--hover');
   });
 });
-/* ================================
-   BARRAS DE IDIOMAS ANIMADAS
-   ================================ */
-const langBars = document.querySelectorAll('.language-card__fill');
-
-const langObserver = new IntersectionObserver((entries) => {
-  entries.forEach(entry => {
-    if (entry.isIntersecting) {
-      const width = entry.target.dataset.width;
-      entry.target.style.width = width + '%';
-      langObserver.unobserve(entry.target);
-    }
-  });
-}, { threshold: 0.3 });
-
-langBars.forEach(bar => langObserver.observe(bar));
 
 // ===== HERO MATRIX =====
 const canvas = document.getElementById('heroMatrix');
@@ -214,4 +198,52 @@ filterBtns.forEach(btn => {
     });
   });
 });
+
+/* ===== FORMULARIO DE CONTACTO (Web3Forms) ===== */
+(function () {
+  const form = document.getElementById('contactForm');
+  const status = document.getElementById('formStatus');
+  if (!form || !status) return;
+
+  const button = form.querySelector('button[type="submit"]');
+
+  // Texto según el idioma activo (con respaldo en español)
+  const t = (key) => translations[currentLang]?.[key] ?? translations.es[key];
+
+  function showStatus(key, type) {
+    status.textContent = t(key);
+    status.classList.remove('form-status--ok', 'form-status--error');
+    if (type) status.classList.add('form-status--' + type);
+  }
+
+  form.addEventListener('submit', async (event) => {
+    event.preventDefault();
+
+    // Honeypot: si está marcado, es un bot. Se descarta en silencio.
+    if (form.botcheck.checked) return;
+
+    button.disabled = true;
+    showStatus('form_sending');
+
+    try {
+      const response = await fetch('https://api.web3forms.com/submit', {
+        method: 'POST',
+        body: new FormData(form),
+        signal: AbortSignal.timeout(15000),
+      });
+      const data = await response.json();
+
+      if (data.success) {
+        showStatus('form_ok', 'ok');
+        form.reset();
+      } else {
+        showStatus('form_error', 'error');
+      }
+    } catch (error) {
+      showStatus('form_network', 'error');
+    } finally {
+      button.disabled = false;
+    }
+  });
+})();
 

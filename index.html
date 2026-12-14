@@ -1,6 +1,29 @@
 <!DOCTYPE html>
 <html lang="es">
 <head>
+  <!-- Favicon -->
+  <link rel="icon" type="image/svg+xml" href="img/favicon.svg">
+ 
+
+  <!-- SEO Básico -->
+   <meta name="description" content="Portafolio de Sebastian Rodriguez — Desarrollador Full Stack Junior desde República Dominicana.">
+   <link rel="canonical" href="https://devsebas.com/">
+
+  <!-- Open Graph (LinkdIn, WhatsApp, Facebook) -->
+  <meta property="og:type" content="website">
+  <meta property="og:url" content="https://devsebas.tech/">
+  <meta property="og:title" content="DevSebas — Full Stack Developer">
+  <meta property="og:description" content="Portafolio de Sebastian Rodriguez — Desarrollador Full Stack Junior desde República Dominicana.">
+  <meta property="og:image" content="https://devsebas.tech/img/avatar.svg">
+  <meta property="og:image:width" content="1200">
+  <meta property="og:image:height" content="630">
+
+  <!-- Twitter Card / X -->
+  <meta name="twitter:card" content="summary_large_image">
+  <meta name="twitter:title" content="DevSebas — Full Stack Developer">
+  <meta name="twitter:description" content="Portafolio de Sebastian Rodriguez — Desarrollador Full Stack Junior desde República Dominicana.">
+  <meta name="twitter:image" content="https://devsebas.tech/img/avatar.svg">
+
   <meta charset="UTF-8" />
   <meta name="viewport" content="width=device-width, initial-scale=1.0" />
   <title>DevSebas — Full Stack Developer</title>
@@ -22,7 +45,6 @@
 <canvas class="hero__matrix" id="heroMatrix"></canvas>
 <div class="hero__scanlines"></div>
 
-<!-- ===== CURSOR ===== -->
 
 <!-- ===== CURSOR ===== -->
   <div class="cursor-dot" id="cursor"></div>
@@ -45,7 +67,6 @@
      <a href="#experiencia" data-i18n="nav_experiencia">Experiencia</a>
      <a href="#proyectos" data-i18n="nav_proyectos">Proyectos</a>
      <a href="#certificaciones" data-i18n="nav_certs">Certificaciones</a>
-     <a href="#idiomas" data-i18n="nav_idiomas">Idiomas</a>
      <a href="#contacto" data-i18n="nav_contacto">Contacto</a>
     </nav>
     
@@ -78,7 +99,7 @@
 
       <!-- Contenido izquierda -->
       <div class="hero__content">
-        <span class="hero__status" data-i18n="hero_status">Disponible para proyectos</span>
+        <span class="hero__status" data-i18n="hero_status">● Disponible para proyectos</span>
         <p class="hero__greeting" data-i18n="hero_greeting">Hola, mi nombre es</p>
         <h1 class="hero__name">Sebastian Rodriguez</h1>
         <h2 class="hero__role">
@@ -87,7 +108,7 @@
           <span class="cursor">|</span>
         </h2>
         <p class="hero__desc" data-i18n="hero_desc">
-         Desarrollador Full Stack Junior desde 🇩🇴 República Dominicana. 
+         Desarrollador Full Stack Junior desde República Dominicana. 
         Apasionado por construir soluciones reales con código limpio.
          </p>
         <div class="hero__btns">
@@ -118,50 +139,70 @@
     </div>
   </section>
   <!-- ===== SOBRE MÍ ===== -->
-  <section class="section" id="sobre-mi">
-    <div class="container">
+<section class="section" id="sobre-mi">
+  <div class="container">
 
-      <span class="section__tag" data-i18n="sobre_tag">// sobre_mi.js</span>
-      <h2 class="section__title" data-i18n="sobre_title">Sobre mí</h2>
+    <span class="section__tag" data-i18n="sobre_tag">// sobre_mi.js</span>
+    <h2 class="section__title" data-i18n="sobre_title">Sobre mí</h2>
 
-      <div class="about-grid">
+    <div class="about-grid">
 
-        <!-- Texto -->
-        <div class="about__content">
-          <p data-i18n="sobre_p1">
-           Soy <strong>Sebastian Rodriguez</strong>, desarrollador 
-           Full Stack Junior desde 🇩🇴 República Dominicana 
-           con <strong>3 años de experiencia</strong> construyendo 
-           soluciones reales con código limpio y eficiente.
-          </p>
-          <p data-i18n="sobre_p2">
-           Me especializo en <strong>Backend</strong> con Python y Flask, 
-           manejo de bases de datos con <strong>SQL Server y MySQL</strong>, 
-           y tengo bases sólidas en <strong>ciberseguridad</strong> y 
-           desarrollo Frontend.
-           </p>
-           <p data-i18n="sobre_p3">
-           Actualmente cursando <strong>Ingeniería en Ciencias 
-           Computacionales</strong> en UTESA mientras trabajo en 
-           proyectos reales que me desafían a crecer cada día.
-           </p>
+      <!-- Texto -->
+      <div class="about__content">
+        <p data-i18n="sobre_p1">
+          Soy <strong>Sebastian Rodriguez</strong>, desarrollador
+          Full Stack Junior desde República Dominicana
+          con <strong>3 años de experiencia</strong> construyendo
+          soluciones reales con código limpio y eficiente.
+        </p>
+        <p data-i18n="sobre_p2">
+          Me especializo en <strong>Backend</strong> con Python y Flask,
+          manejo de bases de datos con <strong>SQL Server y MySQL</strong>,
+          y tengo bases sólidas en <strong>ciberseguridad</strong> y
+          desarrollo Frontend.
+        </p>
+        <p data-i18n="sobre_p3">
+          Actualmente cursando <strong>Ingeniería en Ciencias
+          Computacionales</strong> en UTESA mientras trabajo en
+          proyectos reales que me desafían a crecer cada día.
+        </p>
 
-          <!-- Stats -->
-          <div class="about__stats">
-            <div class="about__stat">
-              <span class="about__stat-num">3+</span>
-              <span class="about__stat-label" data-i18n="sobre_stat1">Años programando</span>
-            </div>
-            <div class="about__stat">
-              <span class="about__stat-num">13+</span>
-              <span class="about__stat-label" data-i18n="sobre_stat2">Certificaciones</span>
-            </div>
-            <div class="about__stat">
-              <span class="about__stat-num">4</span>
-              <span class="about__stat-label" data-i18n="sobre_stat3">Proyectos</span>
-            </div>
+        <!-- Stats -->
+        <div class="about__stats">
+          <div class="about__stat">
+            <span class="about__stat-num">3+</span>
+            <span class="about__stat-label" data-i18n="sobre_stat1">Años programando</span>
+          </div>
+          <div class="about__stat">
+            <span class="about__stat-num">13+</span>
+            <span class="about__stat-label" data-i18n="sobre_stat2">Certificaciones</span>
+          </div>
+          <div class="about__stat">
+            <span class="about__stat-num">4</span>
+            <span class="about__stat-label" data-i18n="sobre_stat3">Proyectos</span>
           </div>
         </div>
+
+        <!-- Idiomas (hermano de about__stats, no hijo) -->
+        <div class="about__languages">
+          <h3 class="about__subtitle" data-i18n="idiomas_title">Idiomas</h3>
+          <div class="skills-grid">
+            <span class="skill-chip">
+              <i class="ti ti-language"></i>
+              <span data-i18n="idioma1">Español</span>
+              <span>·</span>
+              <span data-i18n="idioma1_level">Nativo</span>
+            </span>
+            <span class="skill-chip">
+              <i class="ti ti-language"></i>
+              <span data-i18n="idioma2">Inglés</span>
+              <span>·</span>
+              <span data-i18n="idioma2_level">Técnico básico</span>
+            </span>
+          </div>
+        </div>
+
+      </div><!-- /about__content -->
 
         <!-- Card de info -->
         <div class="about__card">
@@ -565,41 +606,6 @@
     </div>
   </section>
 
-  <!-- ===== IDIOMAS ===== -->
-  <section class="section" id="idiomas">
-    <div class="container">
-
-      <span class="section__tag" data-i18n="idiomas_tag">// idiomas.js</span>
-      <h2 class="section__title" data-i18n="idiomas_title">Idiomas</h2>
-
-      <div class="languages-grid">
-
-        <div class="language-card">
-          <div class="language-card__flag">🇩🇴</div>
-          <div class="language-card__info">
-            <h3 data-i18n="idioma1">Español</h3>
-            <span class="language-card__level" data-i18n="idioma1_level">Nativo</span>
-            <div class="language-card__bar">
-              <div class="language-card__fill" data-width="100"></div>
-            </div>
-          </div>
-        </div>
-
-        <div class="language-card">
-          <div class="language-card__flag">🇺🇸</div>
-          <div class="language-card__info">
-            <h3 data-i18n="idioma2">Inglés</h3>
-            <span class="language-card__level" data-i18n="idioma2_level">Técnico básico</span>
-            <div class="language-card__bar">
-              <div class="language-card__fill" data-width="45"></div>
-            </div>
-          </div>
-        </div>
-
-      </div>
-    </div>
-  </section>
-
   <!-- ===== CONTACTO ===== -->
   <section class="section" id="contacto">
     <div class="container">
@@ -634,26 +640,39 @@
         </div>
 
         <!-- Formulario derecha -->
-        <form class="contact-form" id="contactForm">
-          <div class="form-group">
-            <label for="nombre" data-i18n="contacto_nombre">Nombre</label>
-            <input type="text" id="nombre" name="nombre" 
-            data-i18n-ph="contacto_nombre_ph" placeholder="Tu nombre" required /> 
-          </div>
-          <div class="form-group">
-            <label for="email" data-i18n="contacto_email">Email</label>
-            <input type="email" id="email" name="email" 
-           data-i18n-ph="contacto_email_ph" placeholder="tu@email.com" required />
-          </div>
-          <div class="form-group">
-            <label for="mensaje" data-i18n="contacto_mensaje">Mensaje</label>
-            <textarea id="mensaje" name="mensaje" rows="4" 
-            data-i18n-ph="contacto_mensaje_ph" placeholder="Cuéntame sobre tu proyecto..."></textarea>
-          </div>
-          <button type="submit" class="btn btn--primary btn--full" data-i18n="contacto_btn">
-           Enviar mensaje →
-          </button>
-        </form>
+<form class="contact-form" id="contactForm">
+
+  <input type="hidden" name="access_key" value="12c930c4-8155-43e8-8516-0791749070d2">
+  <input type="hidden" name="subject" value="Nuevo mensaje desde tu portafolio DevSebas">
+ 
+  <div class="form-honeypot" aria-hidden="true">
+    <input type="checkbox" name="botcheck" tabindex="-1" autocomplete="off">
+  </div>
+
+  <div class="form-group">
+    <label for="nombre" data-i18n="contacto_nombre">Nombre</label>
+    <input type="text" id="nombre" name="nombre" autocomplete="name"
+      data-i18n-ph="contacto_nombre_ph" placeholder="Tu nombre" required />
+  </div>
+
+  <div class="form-group">
+    <label for="email" data-i18n="contacto_email">Email</label>
+    <input type="email" id="email" name="email" autocomplete="email"
+      data-i18n-ph="contacto_email_ph" placeholder="tu@email.com" required />
+  </div>
+
+  <div class="form-group">
+    <label for="mensaje" data-i18n="contacto_mensaje">Mensaje</label>
+    <textarea id="mensaje" name="mensaje" rows="4" required minlength="10"
+      data-i18n-ph="contacto_mensaje_ph" placeholder="Cuéntame sobre tu proyecto..."></textarea>
+  </div>
+
+  <button type="submit" class="btn btn--primary btn--full" data-i18n="contacto_btn">
+    Enviar mensaje →
+  </button>
+  <p class="form-status" id="formStatus" role="status" aria-live="polite"></p>
+
+</form>
 
       </div>
     </div>

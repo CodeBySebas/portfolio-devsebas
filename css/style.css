@@ -1309,3 +1309,27 @@ a, button, input, textarea, select, label,
 @media (prefers-reduced-motion: reduce) {
   .reveal { opacity: 1; transform: none; transition: none; }
 }
+
+.form-honeypot {
+  position: absolute;
+  left: -9999px;
+  width: 1px;
+  height: 1px;
+  overflow: hidden;
+}
+
+.form-status {margin-top : var(--space-3); font-family: var(--font-code); font-size: 13px; }
+.form-status--ok { color: var(--green) }
+.form-status--error {color: #ff6b6b; }
+
+.about__languages { margin-top: var(--space-5); }
+
+.about__subtitle {
+  font-family: var(--font-code);
+  font-size: 14px;
+  font-weight: 600;
+  color: var(--green);
+  margin-bottom: var(--space-3);
+}
+
+.btn--full { width: 100%; justify-content: center; }
