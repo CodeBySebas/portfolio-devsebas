@@ -1321,3 +1321,13 @@ a, button, input, textarea, select, label,
 .form-status {margin-top : var(--space-3); font-family: var(--font-code); font-size: 13px; }
 .form-status--ok { color: var(--green) }
 .form-status--error {color: #ff6b6b; }
+
+.about__languages { margin-top: var(--space-5); }
+
+.about__subtitle {
+  font-family: var(--font-code);
+  font-size: 14px;
+  font-weight: 600;
+  color: var(--green);
+  margin-bottom: var(--space-3);
+}

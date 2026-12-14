@@ -129,7 +129,7 @@ const translations = {
     hero_status: '● Available for projects',
     hero_greeting: 'Hi, my name is',
     hero_role_prefix: "I'm ",
-    hero_desc: 'Junior Full Stack Developer from 🇩🇴 Dominican Republic. Passionate about building real solutions with clean code.',
+    hero_desc: 'Junior Full Stack Developer from Dominican Republic. Passionate about building real solutions with clean code.',
     hero_btn_proyectos: 'View projects →',
     hero_btn_cv: 'Download CV',
     hero_btn_contacto: 'Contact me',
@@ -137,7 +137,7 @@ const translations = {
     // Sobre mí
     sobre_tag: '// about_me.js',
     sobre_title: 'About me',
-    sobre_p1: 'I am <strong>Sebastian Rodriguez</strong>, a Junior Full Stack Developer from 🇩🇴 Dominican Republic with <strong>3 years of experience</strong> building real solutions with clean and efficient code.',
+    sobre_p1: 'I am <strong>Sebastian Rodriguez</strong>, a Junior Full Stack Developer from Dominican Republic with <strong>3 years of experience</strong> building real solutions with clean and efficient code.',
     sobre_p2: 'I specialize in <strong>Backend</strong> with Python and Flask, database management with <strong>SQL Server and MySQL</strong>, and have solid foundations in <strong>cybersecurity</strong> and Frontend development.',
     sobre_p3: 'Currently studying <strong>Computer Science Engineering</strong> at UTESA while working on real projects that challenge me to grow every day.',
     sobre_stat1: 'Years coding',
